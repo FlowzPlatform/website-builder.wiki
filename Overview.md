@@ -7,6 +7,11 @@
 2. Invite: Collaborate with other users on your project  to work and as team and develop the websites
 3. Banner Management: Create and dit all of the banners on your site. Upload/Retrieve images directly from an to Cloudinary. Import your images from Facebook, Instagram, direct image URL, etc.
 
+- **Subscription Roles** :
+  - Website builder provides two types of roles:
+    - **Admin:** Has full Access. Can invite developer for development.
+    - **Developer:** Cannot delete files.
+
 - **Website Editor**:
 
 1. Create/Clone/List/Delete your websites from direcotry listing. Create website from predefined starter templates or you can **Clone** existing website.
